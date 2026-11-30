@@ -24,7 +24,7 @@
 const thiago = {
   nome:       "Thiago Emanuel Araújo Jorge de Sá",
   localidade: "Teresina, PI — Brasil",
-  foco:       ["Desenvolvimento Web", "Full Stack", "Interfaces Modernas"],
+  foco:       ["Desenvolvimento de Jogos", "Full Stack"],
   estudando:  ["Supabase", "Oracle"],
   pronomes:   "ele/dele",
 };
